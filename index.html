@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ISKCON Rampura – Devotee Pathway</title>
+<meta name="claude:search" content="ISKCON Rampura devotee pathway: requirements for seven stages from Shraddhavan, Krishna Sevaka, Sadhaka, Upasaka and Srila Prabhupada Ashraya to Shelter assessment and first initiation recommendation. Tabs per stage with chanting rounds, reading, hearing, rules, exams and service. English with Kannada labels.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#fffaf3;--card:#fff;--text:#2b2118;--muted:#6f5f50;--accent:#d9660b;--soft:#fde8d3;--line:#ecd9c4;--ok:#2e7d32;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1511;--card:#261d17;--text:#f4e9dc;--muted:#bba995;--accent:#ff9a4d;--soft:#3a2818;--line:#3d2f24;--ok:#7bd07f}}
+:root[data-theme="dark"]{--bg:#1b1511;--card:#261d17;--text:#f4e9dc;--muted:#bba995;--accent:#ff9a4d;--soft:#3a2818;--line:#3d2f24;--ok:#7bd07f}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"Noto Sans Kannada",sans-serif;line-height:1.55}
+header{background:var(--soft);border-bottom:2px solid var(--accent);padding:1.2rem 1rem 1.5rem;text-align:center}
+header h1{margin:.7rem 0 .2rem;font-family:Georgia,"Noto Sans Kannada",serif;font-size:clamp(1.5rem,5vw,2.2rem);color:var(--accent)}
+header p{margin:0;color:var(--muted)}
+.lang{display:inline-flex;border:2px solid var(--accent);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--accent);padding:.35rem 1rem;font-weight:700;cursor:pointer;font:inherit}
+.lang button[aria-pressed=true]{background:var(--accent);color:var(--bg)}
+nav{display:flex;gap:.5rem;overflow-x:auto;padding:.9rem 1rem;max-width:900px;margin:0 auto}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:.45rem .9rem;cursor:pointer;font:inherit;font-size:.9rem}
+nav button[aria-selected=true]{background:var(--accent);color:var(--bg);border-color:var(--accent);font-weight:700}
+main{max-width:900px;margin:0 auto;padding:0 1rem 3rem}
+h2{font-family:Georgia,"Noto Sans Kannada",serif;color:var(--accent);margin:.3rem 0 .8rem}
+.row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;margin-bottom:.7rem;display:grid;grid-template-columns:200px 1fr;gap:.5rem 1rem}
+@media(max-width:640px){.row{grid-template-columns:1fr}}
+.lb{font-weight:700;color:var(--muted)}
+.val ul{margin:0;padding-left:1.1rem}.val li{margin:.25rem 0}
+.val p{margin:.15rem 0}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;color:var(--ok);border:1px solid var(--ok);border-radius:999px;padding:0 .45rem;margin-left:.4rem;vertical-align:middle}
+a{color:var(--accent);font-weight:600}
+.note{background:var(--soft);border-left:4px solid var(--accent);border-radius:8px;padding:.7rem 1rem;margin-top:1rem;font-size:.92rem}
+footer{text-align:center;color:var(--muted);padding:0 1rem 2rem;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="kn" aria-pressed="false">ಕನ್ನಡ</button></div>
+<h1 id="ttl">ISKCON Rampura</h1>
+<p id="sub">Devotee pathway: requirements at each stage</p>
+</header>
+<nav id="tabs" role="tablist"></nav>
+<main id="out"></main>
+<footer>Hare Krishna 🙏</footer>
+<script>
+(function(){
+var W='https://iskconwhitefield.org/';
+var LK={'Pancha tattva mantra':W+'wp-content/uploads/2025/05/panca-tattva.pdf','Prabhupada pranam mantra':W+'wp-content/uploads/2025/05/panca-tattva.pdf','Sikshastakam':W+'wp-content/uploads/2025/05/siksastakam-cc.pdf','Ten offenses to be avoided':'https://iskcondesiretree.com/page/the-ten-offenses-to-the-holy','Prayers for offering Bhoga':W+'bhoga-offering/','Prasadam honoring mantra':W+'wp-content/uploads/2025/05/Prasadam-Prayer.pdf'};
+var CORE=Object.keys(LK);
+var RULES=[
+[0,'I will read the teachings of Lord Krishna as given in the books of Srila Prabhupada.'],
+[0,'I will be an active devotee in the temple\'s congregation, that is, I will visit the temple as often as possible, participate and associate with Krishna Conscious programs &amp; festivals in the IBC/temple.'],
+[1,'Refraining from non-vegetarian food (meat, fish and eggs) and try to lead a moral life.'],
+[1,'I will be dedicated to personal improvement in devotional practice and purity, by gradually applying the teachings of Srila Prabhupada under the guidance of his representatives.'],
+[1,'I will accept that Lord Krishna is the Supreme Personality of Godhead.'],
+[2,'I will lead a pure holy life by avoiding intoxication (alcoholic drinks), meat-eating, gambling and extramarital sex.'],
+[2,'I will study the books of Srila Prabhupada and attend the classes in ISKCON as often as possible (at least Sunday Bhagavatam or Bhagavad-gita every week).'],
+[2,'I will worship Lord Krishna as far as practical at home, by setting up an altar, offering arati and foodstuffs, worshipping the sacred tulasi plant and following basic sadhana like rising early in the morning.'],
+[2,'I will observe fasting on the Ekadashi and festival days as indicated in the Vaishnava Calendar. <a href="'+W+'bhoga-offering/" target="_blank" rel="noopener">Bhoga Offering Procedure</a>'],
+[3,'I will accept the acharyas in the Gaudiya Parampara.'],
+[3,'I will fast for the appearance and disappearance of the previous acharyas &amp; Lord as given in the Vaishnava Calendar.'],
+[4,'I will avoid intoxication including coffee &amp; tea, cinema, sports. I will also abstain from taking onion and garlic.'],
+[4,'I will be actively engaging in preaching (according to my capacity) to others about Krishna Consciousness.'],
+[4,'I will follow a strict sadhana programme at home by rising early in the morning and following a programme similar to the temple as far as possible.']];
+var ST=[
+{n:'Shraddhavan',k:'ಶ್ರದ್ಧಾವಾನ್',c:'1',x:[],h:['Recommended – SP\'s BG classes','<a href="https://1drv.ms/u/s!AnJ7A8FP0IylmtccKktW9vtFGbiCjg?e=KQAdyQ" target="_blank" rel="noopener">BG Chapter 1</a>'],q:0,s:'An open book test <a href="'+W+'wp-content/uploads/2025/05/Shiksha-Question-Set_Shraddhavan-1.docx" target="_blank" rel="noopener">(questionnaire)</a>',t:'No',i:'No',v:'Recommended',m:'Recommended',b:'Recommended'},
+{n:'Krishna Sevaka',k:'ಕೃಷ್ಣ ಸೇವಕ',c:'4',x:['Beyond Birth &amp; Death','Science of Self Realization – chapter 1','Bhagavad-gita As It Is – Introduction &amp; Chapter 1'],h:['Recommended – SP\'s BG classes (BG 1 chapter)'],q:1,s:'An open book test',t:'No',i:'No',v:'Recommended',m:'Recommended',b:'Recommended'},
+{n:'Krishna Sadhaka',k:'ಕೃಷ್ಣ ಸಾಧಕ',c:'8 to 12',x:['Beyond Birth &amp; Death','Science of Self Realization – chapter 1–3','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–6','Raja Vidya','Matchless Gift','Recommended – Krishna book'],h:['Must – SP\'s BG classes (BG 2–6 chapters)'],q:2,s:'An open book test',t:'No',i:'No',v:'Must have min one weekly service at IBC/temple',m:'Must have',b:'Must attend weekly BV'},
+{n:'Krishna Upasaka',k:'ಕೃಷ್ಣ ಉಪಾಸಕ',c:'12 to 16',x:['Beyond Birth &amp; Death','Science of Self Realization – chapter 1–5','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–12','Raja Vidya','Matchless Gift','Recommended – Krishna book'],h:['Must – SP\'s BG classes (BG 7–12 chapters)'],q:3,s:'A closed book test at Sector level',t:'Basic Vaishnava Etiquette',i:'Yes, BV',v:'Must have min one weekly service at IBC/temple',m:'Must have',b:'Must attend weekly BV'},
+{n:'Srila Prabhupada Ashraya',k:'ಶ್ರೀಲ ಪ್ರಭುಪಾದ ಆಶ್ರಯ',c:'16',x:['Beyond Birth &amp; Death','Science of Self Realization – chapter 1–8','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–18','Sikshastakam','Raja Vidya','Matchless Gift','Recommended – Krishna book','Srila Prabhupada book (Your ever well wisher)','Teachings of Lord Caitanya (Chapter 17)','Optional – Scriptural Evidence that Lord Chaitanya is Lord Krishna Himself'],h:['Must – SP\'s BG classes','Optional – SP\'s SB Classes (SB Canto 1, BG 13–18 chapters)'],q:4,s:'A closed book test at IBC level',t:'SP Position Seminar',i:'Yes, IBC',v:'Must have min one weekly service at IBC/temple',m:'Must have',b:'Recommend to lead BV'},
+{n:'Aspiration Assessment / Shelter',k:'ಆಕಾಂಕ್ಷಾ ಮೌಲ್ಯಮಾಪನ / ಆಶ್ರಯ',c:'16',x:['Beyond Birth &amp; Death','Science of Self Realization – chapter 1–8','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–18','Sikshastakam','Raja Vidya','Matchless Gift','Recommended – Krishna book','Srila Prabhupada book (Your ever well wisher)','Should have taken Srila Prabhupada Ashraya','Bhagavad-gita As It Is (Twice)','Nectar of Instruction','Nectar of Devotion (up to 19th Chapter)','Teachings of Lord Caitanya (Chapter 17)','Optional – Scriptural Evidence that Lord Chaitanya is Lord Krishna Himself','<a href="https://gbc.iskcon.org/harmonizing-iskcons-lines-of-authority/" target="_blank" rel="noopener">gbc.iskcon.org/harmonizing-iskcons-lines-of-authority</a>','<a href="http://www.dandavats.com/wp-content/uploads/GBCRES13.html" target="_blank" rel="noopener">dandavats.com/wp-content/uploads/GBCRES13.html</a>'],h:['Must – SP\'s BG classes','Optional – SP\'s SB Classes (SB Canto 1, BG 13–18 chapters)'],q:4,s:'A closed book test at IBC level (15 questions from GBC)',t:'Vaishnava etiquette seminar',i:'Yes, IBC',v:'Must have min one weekly service at IBC/temple',m:'Must have',b:'Recommend to lead BV'},
+{n:'Recommendation for 1st Initiation',k:'ಮೊದಲ ದೀಕ್ಷೆಯ ಶಿಫಾರಸು',c:'16',g:1,x:['Beyond Birth &amp; Death','Science of Self Realization – chapter 1–8','Raja Vidya','Matchless Gift','Recommended – Krishna book','Srila Prabhupada book (Your ever well wisher)','Srimad Bhagavatam Canto 1','Bhagavad-gita As It Is (Twice)','Life and Teachings of Lord Chaitanya','Nectar of Instruction','Nectar of Devotion (up to 19th Chapter)'],h:['Must – SP\'s BG classes','SB Canto 2'],q:4,s:'A closed book test at IBC (1st Initiation – Writing Shiksha paper). If you are aspiring initiation from HH Jayapataka Swami Maharaja, then refer to the document: First Initiation Candidate Pre-requisites (HH Jayapataka Swami Maharaja); else refer to this document: First Initiation Candidate Pre-requisites',t:'IDC, Holy Name (Harinaam Chintamani), Vaishnava etiquette (or manual)',i:'Yes',v:'Must have min one weekly service at IBC/temple',m:'Senior disciple of Guru for association or guidance should be identified before initiation',b:'Recommend to lead BV',note:'When a recommendation letter for initiation is issued from IBC, it means IBC vouches for the applicant\'s stability in terms of sadhana and leading a moral life. To get a fair evaluation, the devotee must be connected to IBC for at least 6 months.'}];
+var UI={ttl:['ISKCON Rampura','ISKCON ರಾಂಪುರ'],sub:['Devotee pathway: requirements at each stage','ಭಕ್ತರ ಹಂತಗಳು: ಪ್ರತಿ ಹಂತದ ಅವಶ್ಯಕತೆಗಳು'],
+c:['Chanting – min rounds','ಜಪ – ಕನಿಷ್ಠ ಸುತ್ತುಗಳು'],r:['Reading','ಓದುವಿಕೆ'],h:['Hearing','ಶ್ರವಣ'],q:['Rules and Regulations','ನಿಯಮಗಳು ಮತ್ತು ನಿಬಂಧನೆಗಳು'],s:['Writing Shiksha Paper','ಶಿಕ್ಷಾ ಪತ್ರಿಕೆ ಬರೆಯುವುದು'],t:['Training – Attend Seminar','ತರಬೇತಿ – ಸೆಮಿನಾರ್'],i:['Interview','ಸಂದರ್ಶನ'],v:['Service at IBC/Temple','IBC/ದೇವಾಲಯದಲ್ಲಿ ಸೇವೆ'],m:['Mentor / Guide','ಮಾರ್ಗದರ್ಶಕ'],b:['Attending BV','BV ಹಾಜರಾತಿ'],nw:['New','ಹೊಸದು']};
+var VT={'No':'ಇಲ್ಲ','Yes':'ಹೌದು','Recommended':'ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ','Must have':'ಕಡ್ಡಾಯ'};
+var RK=['ನಾನು ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಗ್ರಂಥಗಳಲ್ಲಿ ನೀಡಲಾದ ಭಗವಾನ್ ಶ್ರೀ ಕೃಷ್ಣನ ಉಪದೇಶಗಳನ್ನು ಓದುತ್ತೇನೆ.','ನಾನು ದೇವಾಲಯದ ಸಮುದಾಯದಲ್ಲಿ ಸಕ್ರಿಯ ಭಕ್ತನಾಗಿರುತ್ತೇನೆ; ಅಂದರೆ ಸಾಧ್ಯವಾದಷ್ಟು ಹೆಚ್ಚು ಬಾರಿ ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡುತ್ತೇನೆ ಮತ್ತು IBC/ದೇವಾಲಯದ ಕೃಷ್ಣ ಪ್ರಜ್ಞೆಯ ಕಾರ್ಯಕ್ರಮಗಳು ಹಾಗೂ ಉತ್ಸವಗಳಲ್ಲಿ ಭಾಗವಹಿಸಿ ಭಕ್ತರ ಸಹವಾಸ ಮಾಡುತ್ತೇನೆ.','ಮಾಂಸ, ಮೀನು, ಮೊಟ್ಟೆ ಸೇರಿದಂತೆ ಮಾಂಸಾಹಾರವನ್ನು ವರ್ಜಿಸಿ ನೈತಿಕ ಜೀವನ ನಡೆಸಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ.','ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಉಪದೇಶಗಳನ್ನು ಅವರ ಪ್ರತಿನಿಧಿಗಳ ಮಾರ್ಗದರ್ಶನದಲ್ಲಿ ಹಂತಹಂತವಾಗಿ ಅಳವಡಿಸಿಕೊಂಡು, ಭಕ್ತಿಯ ಆಚರಣೆ ಹಾಗೂ ಶುದ್ಧತೆಯಲ್ಲಿ ವೈಯಕ್ತಿಕ ಸುಧಾರಣೆಗೆ ಬದ್ಧನಾಗಿರುತ್ತೇನೆ.','ಭಗವಾನ್ ಶ್ರೀ ಕೃಷ್ಣನೇ ಪರಮ ಪುರುಷೋತ್ತಮ ಭಗವಂತ ಎಂದು ಒಪ್ಪಿಕೊಳ್ಳುತ್ತೇನೆ.','ಮಾದಕ ವಸ್ತುಗಳು (ಮದ್ಯ), ಮಾಂಸಾಹಾರ, ಜೂಜು ಮತ್ತು ವಿವಾಹೇತರ ಸಂಬಂಧಗಳನ್ನು ತ್ಯಜಿಸಿ ಶುದ್ಧ ಪವಿತ್ರ ಜೀವನ ನಡೆಸುತ್ತೇನೆ.','ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಗ್ರಂಥಗಳನ್ನು ಅಧ್ಯಯನ ಮಾಡುತ್ತೇನೆ ಮತ್ತು ಸಾಧ್ಯವಾದಷ್ಟು ಹೆಚ್ಚು ಬಾರಿ ಇಸ್ಕಾನ್ ತರಗತಿಗಳಿಗೆ ಹಾಜರಾಗುತ್ತೇನೆ (ಕನಿಷ್ಠ ಪ್ರತಿ ವಾರ ಭಾನುವಾರದ ಭಾಗವತಂ ಅಥವಾ ಭಗವದ್ಗೀತಾ ತರಗತಿ).','ಮನೆಯಲ್ಲಿ ಸಾಧ್ಯವಾದಷ್ಟು ಭಗವಾನ್ ಕೃಷ್ಣನನ್ನು ಆರಾಧಿಸುತ್ತೇನೆ: ಪೂಜಾ ವೇದಿಕೆ ಸ್ಥಾಪಿಸಿ, ಆರತಿ ಮತ್ತು ಆಹಾರ ನೈವೇದ್ಯ ಅರ್ಪಿಸಿ, ತುಳಸಿಯನ್ನು ಪೂಜಿಸಿ, ಬೆಳಿಗ್ಗೆ ಬೇಗ ಏಳುವಂತಹ ಮೂಲ ಸಾಧನೆಯನ್ನು ಅನುಸರಿಸುತ್ತೇನೆ.','ವೈಷ್ಣವ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಸೂಚಿಸಿದಂತೆ ಏಕಾದಶಿ ಮತ್ತು ಹಬ್ಬದ ದಿನಗಳಲ್ಲಿ ಉಪವಾಸ ಆಚರಿಸುತ್ತೇನೆ. <a href="'+W+'bhoga-offering/" target="_blank" rel="noopener">ಭೋಗ ಅರ್ಪಣೆ ವಿಧಾನ</a>','ಗೌಡೀಯ ಪರಂಪರೆಯ ಆಚಾರ್ಯರನ್ನು ಸ್ವೀಕರಿಸುತ್ತೇನೆ.','ವೈಷ್ಣವ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ನೀಡಿರುವಂತೆ ಹಿಂದಿನ ಆಚಾರ್ಯರ ಮತ್ತು ಭಗವಂತನ ಆವಿರ್ಭಾವ ಹಾಗೂ ತಿರೋಭಾವ ದಿನಗಳಲ್ಲಿ ಉಪವಾಸ ಮಾಡುತ್ತೇನೆ.','ಕಾಫಿ, ಚಹಾ, ಸಿನಿಮಾ, ಕ್ರೀಡೆ ಸೇರಿದಂತೆ ಮಾದಕ ವಸ್ತುಗಳನ್ನು ತ್ಯಜಿಸುತ್ತೇನೆ. ಈರುಳ್ಳಿ ಮತ್ತು ಬೆಳ್ಳುಳ್ಳಿಯನ್ನೂ ವರ್ಜಿಸುತ್ತೇನೆ.','ನನ್ನ ಸಾಮರ್ಥ್ಯಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಕೃಷ್ಣ ಪ್ರಜ್ಞೆಯ ಬಗ್ಗೆ ಇತರರಿಗೆ ಸಕ್ರಿಯವಾಗಿ ಪ್ರಚಾರ ಮಾಡುತ್ತೇನೆ.','ಮನೆಯಲ್ಲಿ ಬೆಳಿಗ್ಗೆ ಬೇಗ ಎದ್ದು, ಸಾಧ್ಯವಾದಷ್ಟು ದೇವಾಲಯದಂತೆಯೇ ಕಟ್ಟುನಿಟ್ಟಾದ ಸಾಧನಾ ಕಾರ್ಯಕ್ರಮವನ್ನು ಅನುಸರಿಸುತ್ತೇನೆ.'];
+var KN={'Pancha tattva mantra':'ಪಂಚತತ್ತ್ವ ಮಂತ್ರ','Prabhupada pranam mantra':'ಪ್ರಭುಪಾದ ಪ್ರಣಾಮ ಮಂತ್ರ','Sikshastakam':'ಶಿಕ್ಷಾಷ್ಟಕ','Ten offenses to be avoided':'ತಪ್ಪಿಸಬೇಕಾದ ಹತ್ತು ಅಪರಾಧಗಳು','Prayers for offering Bhoga':'ಭೋಗ ನೈವೇದ್ಯ ಅರ್ಪಣೆಯ ಪ್ರಾರ್ಥನೆಗಳು','Prasadam honoring mantra':'ಪ್ರಸಾದ ಸ್ವೀಕಾರ ಮಂತ್ರ','Guru Pranam Mantra':'ಗುರು ಪ್ರಣಾಮ ಮಂತ್ರ','Beyond Birth &amp; Death':'ಜನ್ಮ ಮರಣಗಳ ಆಚೆ','Science of Self Realization – chapter 1':'ಆತ್ಮಸಾಕ್ಷಾತ್ಕಾರದ ವಿಜ್ಞಾನ – ಅಧ್ಯಾಯ 1','Science of Self Realization – chapter 1–3':'ಆತ್ಮಸಾಕ್ಷಾತ್ಕಾರದ ವಿಜ್ಞಾನ – ಅಧ್ಯಾಯ 1–3','Science of Self Realization – chapter 1–5':'ಆತ್ಮಸಾಕ್ಷಾತ್ಕಾರದ ವಿಜ್ಞಾನ – ಅಧ್ಯಾಯ 1–5','Science of Self Realization – chapter 1–8':'ಆತ್ಮಸಾಕ್ಷಾತ್ಕಾರದ ವಿಜ್ಞಾನ – ಅಧ್ಯಾಯ 1–8','Bhagavad-gita As It Is – Introduction &amp; Chapter 1':'ಭಗವದ್ಗೀತಾ ಯಥಾರೂಪ – ಪೀಠಿಕೆ ಮತ್ತು ಅಧ್ಯಾಯ 1','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–6':'ಭಗವದ್ಗೀತಾ ಯಥಾರೂಪ – ಪೀಠಿಕೆ ಮತ್ತು ಅಧ್ಯಾಯ 1–6','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–12':'ಭಗವದ್ಗೀತಾ ಯಥಾರೂಪ – ಪೀಠಿಕೆ ಮತ್ತು ಅಧ್ಯಾಯ 1–12','Bhagavad-gita As It Is – Introduction &amp; Chapter 1–18':'ಭಗವದ್ಗೀತಾ ಯಥಾರೂಪ – ಪೀಠಿಕೆ ಮತ್ತು ಅಧ್ಯಾಯ 1–18','Raja Vidya':'ರಾಜ ವಿದ್ಯಾ','Matchless Gift':'ಅನುಪಮ ಕೊಡುಗೆ','Recommended – Krishna book':'ಶಿಫಾರಸು – ಕೃಷ್ಣ ಪುಸ್ತಕ','Srila Prabhupada book (Your ever well wisher)':'ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಪುಸ್ತಕ (ನಿಮ್ಮ ಸದಾ ಹಿತೈಷಿ)','Teachings of Lord Caitanya (Chapter 17)':'ಶ್ರೀ ಚೈತನ್ಯರ ಉಪದೇಶಗಳು (ಅಧ್ಯಾಯ 17)','Optional – Scriptural Evidence':'ಐಚ್ಛಿಕ – ಶ್ರೀ ಚೈತನ್ಯರೇ ಸ್ವತಃ ಭಗವಾನ್ ಕೃಷ್ಣ ಎಂಬುದಕ್ಕೆ ಶಾಸ್ತ್ರ ಪ್ರಮಾಣ','Should have taken Srila Prabhupada Ashraya':'ಶ್ರೀಲ ಪ್ರಭುಪಾದ ಆಶ್ರಯವನ್ನು ಪಡೆದಿರಬೇಕು','Bhagavad-gita As It Is (Twice)':'ಭಗವದ್ಗೀತಾ ಯಥಾರೂಪ (ಎರಡು ಬಾರಿ)','Nectar of Instruction':'ಉಪದೇಶಾಮೃತ','Nectar of Devotion (up to 19th Chapter)':'ಭಕ್ತಿರಸಾಮೃತ ಸಿಂಧು (19ನೇ ಅಧ್ಯಾಯದವರೆಗೆ)','Srimad Bhagavatam Canto 1':'ಶ್ರೀಮದ್ ಭಾಗವತಂ ಸ್ಕಂಧ 1','Life and Teachings of Lord Chaitanya':'ಶ್ರೀ ಚೈತನ್ಯರ ಜೀವನ ಮತ್ತು ಉಪದೇಶಗಳು',"Recommended – SP's BG classes":'ಶಿಫಾರಸು – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಗವದ್ಗೀತಾ ತರಗತಿಗಳು','BG Chapter 1':'ಭಗವದ್ಗೀತೆ ಅಧ್ಯಾಯ 1',"Recommended – SP's BG classes (BG 1 chapter)":'ಶಿಫಾರಸು – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಗವದ್ಗೀತಾ ತರಗತಿಗಳು (ಭ.ಗೀ. 1 ಅಧ್ಯಾಯ)',"Must – SP's BG classes (BG 2–6 chapters)":'ಕಡ್ಡಾಯ – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಗವದ್ಗೀತಾ ತರಗತಿಗಳು (ಭ.ಗೀ. 2–6 ಅಧ್ಯಾಯಗಳು)',"Must – SP's BG classes (BG 7–12 chapters)":'ಕಡ್ಡಾಯ – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಗವದ್ಗೀತಾ ತರಗತಿಗಳು (ಭ.ಗೀ. 7–12 ಅಧ್ಯಾಯಗಳು)',"Must – SP's BG classes":'ಕಡ್ಡಾಯ – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಗವದ್ಗೀತಾ ತರಗತಿಗಳು',"Optional – SP's SB Classes (SB Canto 1, BG 13–18 chapters)":'ಐಚ್ಛಿಕ – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಾಗವತ ತರಗತಿಗಳು (ಭಾ. ಸ್ಕಂಧ 1, ಭ.ಗೀ. 13–18 ಅಧ್ಯಾಯಗಳು)','SB Canto 2':'ಭಾಗವತ ಸ್ಕಂಧ 2','An open book test':'ಪುಸ್ತಕ ನೋಡಿ ಬರೆಯುವ ಪರೀಕ್ಷೆ','(questionnaire)':'(ಪ್ರಶ್ನಾವಳಿ)','A closed book test at Sector level':'ಸೆಕ್ಟರ್ ಮಟ್ಟದ ಪುಸ್ತಕ ನೋಡದೆ ಬರೆಯುವ ಪರೀಕ್ಷೆ','A closed book test at IBC level':'IBC ಮಟ್ಟದ ಪುಸ್ತಕ ನೋಡದೆ ಬರೆಯುವ ಪರೀಕ್ಷೆ','A closed book test at IBC level (15 questions from GBC)':'IBC ಮಟ್ಟದ ಪುಸ್ತಕ ನೋಡದೆ ಬರೆಯುವ ಪರೀಕ್ಷೆ (GBC ಯಿಂದ 15 ಪ್ರಶ್ನೆಗಳು)','A closed book test at IBC (1st':'IBC ಮಟ್ಟದ ಪುಸ್ತಕ ನೋಡದೆ ಬರೆಯುವ ಪರೀಕ್ಷೆ (ಮೊದಲ ದೀಕ್ಷೆ – ಶಿಕ್ಷಾ ಪತ್ರಿಕೆ). ನೀವು ಹೆಚ್.ಹೆಚ್. ಜಯಪತಾಕ ಸ್ವಾಮಿ ಮಹಾರಾಜರಿಂದ ದೀಕ್ಷೆ ಬಯಸುತ್ತಿದ್ದರೆ, ಈ ದಾಖಲೆ ನೋಡಿ: ಮೊದಲ ದೀಕ್ಷಾ ಅಭ್ಯರ್ಥಿಯ ಪೂರ್ವಾಪೇಕ್ಷಿತಗಳು (ಹೆಚ್.ಹೆಚ್. ಜಯಪತಾಕ ಸ್ವಾಮಿ ಮಹಾರಾಜ); ಇಲ್ಲದಿದ್ದರೆ ಈ ದಾಖಲೆ ನೋಡಿ: ಮೊದಲ ದೀಕ್ಷಾ ಅಭ್ಯರ್ಥಿಯ ಪೂರ್ವಾಪೇಕ್ಷಿತಗಳು','Basic Vaishnava Etiquette':'ಮೂಲ ವೈಷ್ಣವ ಶಿಷ್ಟಾಚಾರ','SP Position Seminar':'SP ಸ್ಥಾನ ಸೆಮಿನಾರ್','Vaishnava etiquette seminar':'ವೈಷ್ಣವ ಶಿಷ್ಟಾಚಾರ ಸೆಮಿನಾರ್','IDC, Holy Name (Harinaam Chint':'IDC, ಹೋಲಿ ನೇಮ್ (ಹರಿನಾಮ ಚಿಂತಾಮಣಿ), ವೈಷ್ಣವ ಶಿಷ್ಟಾಚಾರ (ಅಥವಾ ಕೈಪಿಡಿ)','Yes, BV':'ಹೌದು, BV','Yes, IBC':'ಹೌದು, IBC','Must have min one weekly service at IBC/temple':'IBC/ದೇವಾಲಯದಲ್ಲಿ ವಾರಕ್ಕೆ ಕನಿಷ್ಠ ಒಂದು ಸೇವೆ ಕಡ್ಡಾಯ','Senior disciple of Guru for as':'ದೀಕ್ಷೆಗೆ ಮೊದಲು ಸಹವಾಸ ಅಥವಾ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಗುರುಗಳ ಹಿರಿಯ ಶಿಷ್ಯರೊಬ್ಬರನ್ನು ಗುರುತಿಸಬೇಕು','Must attend weekly BV':'ಪ್ರತಿ ವಾರ BV ಗೆ ಹಾಜರಾಗುವುದು ಕಡ್ಡಾಯ','Recommend to lead BV':'BV ಯನ್ನು ನಡೆಸಲು ಶಿಫಾರಸು','8 to 12':'8 ರಿಂದ 12','12 to 16':'12 ರಿಂದ 16','When a recommendation letter f':'IBC ಯಿಂದ ದೀಕ್ಷೆಗೆ ಶಿಫಾರಸು ಪತ್ರ ನೀಡಿದಾಗ, ಅರ್ಜಿದಾರರ ಸಾಧನೆ ಮತ್ತು ನೈತಿಕ ಜೀವನದ ಸ್ಥಿರತೆಗೆ IBC ಖಾತರಿ ನೀಡುತ್ತದೆ ಎಂದರ್ಥ. ನ್ಯಾಯಯುತ ಮೌಲ್ಯಮಾಪನಕ್ಕಾಗಿ ಭಕ್ತರು ಕನಿಷ್ಠ 6 ತಿಂಗಳು IBC ಯೊಂದಿಗೆ ಸಂಪರ್ಕದಲ್ಲಿರಬೇಕು.'};
+function tr(s){if(!L)return s;return s.split(/(<[^>]*>)/).map(function(p){if(p[0]==='<')return p;var k=p.trim(),v=KN[k]||KN[k.slice(0,30)];return v?p.replace(k,v):p}).join('')}
+var V='https://vedabase.io/en/library/',U=W+'wp-content/uploads/2025/05/';
+function A(u,t){return '<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>'}
+var GL=[['Beyond Birth',V+'bbd/'],['Science of Self',V+'ssr/'],['Bhagavad-gita As It Is',V+'bg/'],['Raja Vidya',V+'rv/'],['Recommended – Krishna book',V+'kb/'],['Teachings of Lord Caitanya',V+'tlc/17/'],['Nectar of Instruction',V+'noi/'],['Nectar of Devotion',V+'nod/'],['Srimad Bhagavatam Canto 1',V+'sb/1/'],['Life and Teachings',V+'tlc/']];
+var SK={1:'siksastakam-cc-1.pdf',2:'siksastakam-cc-1-1.pdf',3:'siksastakam-cc-2.pdf',4:'siksastakam-cc-1-2.pdf',5:'siksastakam-cc-3.pdf',6:'siksastakam-cc-1-3.pdf'},PP={5:'Prasadam-Prayer-1.pdf'},YW={4:'Your-Ever-Well-Wisher.pdf',5:'Your-Ever-Well-Wisher-1.pdf',6:'Your-Ever-Well-Wisher-1-1.pdf'},SE={4:'Scriptural-Evidence-that-Lord-Caitanya-is-Lord-Krishna-Himself.pdf',5:'Scriptural-Evidence-that-Lord-Caitanya-is-Lord-Krishna-Himself-1.pdf'};
+var QZ=[U+'Shiksha-Question-Set_Shraddhavan.docx',U+'Shiksha-Question-Set_KrishnaSevaka.docx',U+'Shiksha-Question-Set_KrishnaSadhaka_Updated.docx',U+'Shiksha-Question-Set_KrishnaUpasaka.docx',U+'Shiksha-Question-Set_SrilaPrabhuapdaAshraya_New.docx',U+'Aspiration_Assesment_Form_2024_06_26.docx',''],SR={2:U+'Shiksha-Question-Set_KrishnaSadhaka.docx',5:U+'Aspiration_Assesment_Form.docx'};
+var DL=[['First Initiation Candidate Pre-requisites (HH Jayapataka Swami Maharaja)',W+'wp-content/uploads/2025/07/HH_Jayapataka_Swami_Maharaja_1st_Initiation_Form.pdf'],['First Initiation Candidate Pre-requisites',W+'wp-content/uploads/2025/07/1st_Initiation_Form.pdf']];
+var AU='http://audio.iskcondesiretree.com/index.php?q=f&amp;f=%2F01_-_Srila_Prabhupada%2F01_-_Lectures%2F01_-_English%2F01_-_Topic_wise%2FSrimad_Bhagavatam',B1318='https://1drv.ms/u/s!AnJ7A8FP0IylmtcgOXLO6n5X27JapA?e=qdx8Kv',M="Must – SP's BG classes",OP="Optional – SP's SB Classes";
+var HL={1:["Recommended – SP's BG classes",A('https://onedrive.live.com/?id=A58CD04FC1037B72%21437149&amp;resid=A58CD04FC1037B72%21437149&amp;e=mPfBuN&amp;migratedtospo=true&amp;redeem=aHR0cHM6Ly8xZHJ2Lm1zL3UvcyFBbko3QThGUDBJeWxtdGNkZXBGQTF0eWxvY3BiZ1E_ZT1tUGZCdU4&amp;cid=a58cd04fc1037b72&amp;v=validatepermission','BG 1 chapter')],2:[M,A('https://1drv.ms/u/s!AnJ7A8FP0IylmtceZ2pkfDjyE-xr8A?e=oCOhC6','BG 2–6 chapters')],3:[M,A('https://1drv.ms/u/s!AnJ7A8FP0IylmtcffRM2MZFDvc98aA?e=BL5Hag','BG 7–12 chapters')],4:[M,OP,A(AU,'SB Canto 1')+' · '+A(B1318,'BG 13–18 chapters')],5:[M,OP,A(AU,'SB Canto 1')+' · '+A(B1318,'BG 13–18 chapters')],6:[M,A(AU,'SB Canto 2')]};
+Object.assign(KN,{'BG 1 chapter':'ಭ.ಗೀ. 1 ಅಧ್ಯಾಯ','BG 2–6 chapters':'ಭ.ಗೀ. 2–6 ಅಧ್ಯಾಯಗಳು','BG 7–12 chapters':'ಭ.ಗೀ. 7–12 ಅಧ್ಯಾಯಗಳು','BG 13–18 chapters':'ಭ.ಗೀ. 13–18 ಅಧ್ಯಾಯಗಳು','SB Canto 1':'ಭಾಗವತ ಸ್ಕಂಧ 1',"Optional – SP's SB Classes":'ಐಚ್ಛಿಕ – ಶ್ರೀಲ ಪ್ರಭುಪಾದರ ಭಾಗವತ ತರಗತಿಗಳು','First Initiation Candidate Pre-requisites (HH Jayapataka Swami Maharaja)':'ಮೊದಲ ದೀಕ್ಷಾ ಅಭ್ಯರ್ಥಿಯ ಪೂರ್ವಾಪೇಕ್ಷಿತಗಳು (ಹೆಚ್.ಹೆಚ್. ಜಯಪತಾಕ ಸ್ವಾಮಿ ಮಹಾರಾಜ)','First Initiation Candidate Pre-requisites':'ಮೊದಲ ದೀಕ್ಷಾ ಅಭ್ಯರ್ಥಿಯ ಪೂರ್ವಾಪೇಕ್ಷಿತಗಳು'});
+UI.dq=['Questionnaire','ಪ್ರಶ್ನಾವಳಿ'];UI.dr=['Reading material','ಓದುವ ಸಾಮಗ್ರಿ'];UI.da=['Assessment form & questionnaire','ಮೌಲ್ಯಮಾಪನ ಫಾರ್ಮ್ ಮತ್ತು ಪ್ರಶ್ನಾವಳಿ'];UI.dx=['All requirements (Excel)','ಎಲ್ಲಾ ಅವಶ್ಯಕತೆಗಳು (Excel)'];
+function lk(s){if(s.indexOf('<a')>=0)return s;var u=null;if(s==='Sikshastakam')u=SK[cur];else if(s.indexOf('Srila Prabhupada book')===0)u=YW[cur];else if(s.indexOf('Optional – Scriptural')===0)u=SE[cur];else for(var i=0;i<GL.length;i++)if(s.indexOf(GL[i][0])===0){u=GL[i][1];break}return u?A(u.indexOf('http')===0?u:U+u,s):s}
+function sx(){var d=ST[cur],q=SR[cur]||QZ[cur],o='';if(q&&d.s.indexOf('<a')<0)o+=' '+A(q,tr('(questionnaire)'));if(cur===6)o+='<ul>'+DL.map(function(x){return '<li>'+A(x[1],tr(x[0]))+'</li>'}).join('')+'</ul>';return o}
+function dls(){var p=[];if(QZ[cur])p.push(A(QZ[cur],u(cur===5?'da':'dq')));if(cur===0)p.push(A(U+'01_Shradhavan_requirements.pdf',u('dr')));if(!p.length)return '';return '<p class="sub">📄 '+p.join(' · ')+'</p>'}
+var L=0,cur=0;
+function u(k){return UI[k][L]}
+function vt(x){return L?(VT[x]||tr(x)):x}
+function row(k,html){return '<div class="row"><div class="lb">'+u(k)+'</div><div class="val">'+html+'</div></div>'}
+function li(a){return '<ul>'+a.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'}
+function render(){
+var d=ST[cur],rd=[];
+CORE.forEach(function(n){var t=LK[n]?'<a href="'+(n==='Sikshastakam'&&SK[cur]?U+SK[cur]:n==='Prasadam honoring mantra'&&PP[cur]?U+PP[cur]:LK[n])+'" target="_blank" rel="noopener">'+tr(n)+'</a>':n;rd.push(t);if(n==='Prabhupada pranam mantra'&&d.g)rd.push(tr('Guru Pranam Mantra'))});
+if(d.g){rd=rd.filter(function(x){return x.indexOf('Sikshastakam')<0||true})}
+rd=rd.concat(d.x.map(function(s){return tr(lk(s))}));
+var rl=RULES.map(function(r,i){return [r[0],L?RK[i]:r[1]]}).filter(function(r){return r[0]<=d.q}).map(function(r){return r[1]+(r[0]===d.q&&d.q>0&&cur<5&&cur>0?'<span class="tag">'+u('nw')+'</span>':'')});
+var o='<h2>'+(L?d.k:d.n)+'</h2>'+dls()+row('c',vt(d.c))+row('r',li(rd))+row('h',(HL[cur]||d.h).map(function(x){return '<p>'+tr(x)+'</p>'}).join(''))+row('q',li(rl))+row('s',tr(d.s)+sx())+row('t',vt(d.t))+row('i',vt(d.i))+row('v',vt(d.v))+row('m',vt(d.m))+row('b',vt(d.b));
+if(d.note)o+='<div class="note">'+tr(d.note)+'</div>';
+document.getElementById('out').innerHTML=o;
+var tb=document.getElementById('tabs');
+tb.innerHTML=ST.map(function(s,i){return '<button role="tab" data-i="'+i+'" aria-selected="'+(i===cur)+'">'+(i+1)+'. '+(L?s.k:s.n)+'</button>'}).join('');
+document.getElementById('ttl').textContent=u('ttl');document.getElementById('sub').textContent=u('sub');
+document.documentElement.lang=L?'kn':'en';
+document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',(b.dataset.l==='kn')===!!L)});
+}
+document.getElementById('tabs').addEventListener('click',function(e){var b=e.target.closest('button');if(b){cur=+b.dataset.i;render();window.scrollTo(0,0)}});
+document.querySelector('.lang').addEventListener('click',function(e){var b=e.target.closest('button');if(b){L=b.dataset.l==='kn'?1:0;try{localStorage.setItem('l',L)}catch(x){}render()}});
+try{L=+localStorage.getItem('l')||0}catch(x){}
+render();
+})();
+</script>
+</body>
+</html>
